@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Registration Submitted | Little Gems Nursery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#b05c8e;
+    --secondary:#6b4260;
+    --light:#f8eef4;
+    --text:#333;
+    --green:#00A651;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#faf7fa,#f4e8f1);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.success-card{
+    background:white;
+    width:100%;
+    max-width:700px;
+    border-radius:28px;
+    padding:50px 35px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.08);
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.success-card::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:8px;
+    background:linear-gradient(to right,var(--green),var(--primary));
+}
+
+.logo-row{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.logo-row img{
+    object-fit:contain;
+}
+
+.tick-circle{
+    width:110px;
+    height:110px;
+    background:#e8f8ef;
+    border-radius:50%;
+    margin:0 auto 30px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.tick{
+    font-size:60px;
+    color:var(--green);
+    font-weight:700;
+}
+
+h1{
+    color:var(--secondary);
+    font-size:42px;
+    margin-bottom:18px;
+    line-height:1.2;
+}
+
+p{
+    color:#555;
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:18px;
+}
+
+.info-box{
+    background:var(--light);
+    border:2px solid #ead2df;
+    border-radius:18px;
+    padding:25px;
+    margin-top:30px;
+}
+
+.info-box h3{
+    color:var(--secondary);
+    margin-bottom:12px;
+    font-size:22px;
+}
+
+.info-box p{
+    margin-bottom:0;
+    font-size:16px;
+}
+
+.home-btn{
+    display:inline-block;
+    margin-top:35px;
+    background:var(--primary);
+    color:white;
+    text-decoration:none;
+    padding:16px 34px;
+    border-radius:14px;
+    font-weight:600;
+    font-size:17px;
+    transition:0.3s;
+}
+
+.home-btn:hover{
+    background:var(--secondary);
+    transform:translateY(-2px);
+}
+
+@media(max-width:768px){
+
+    .success-card{
+        padding:40px 22px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    p{
+        font-size:16px;
+    }
+
+    .tick-circle{
+        width:90px;
+        height:90px;
+    }
+
+    .tick{
+        font-size:48px;
+    }
+
+    .logo-row img:first-child{
+        height:60px !important;
+    }
+
+    .logo-row img:last-child{
+        height:70px !important;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="success-card">
+
+<div class="logo-row">
+
+<img src="New KYP Logo.png" alt="KYP Logo" style="height:75px;">
+
+<img src="LG.jpg" alt="Little Gems Logo" style="height:85px;">
+
+</div>
+
+<div class="tick-circle">
+<div class="tick">✓</div>
+</div>
+
+<h1>Registration Form Submitted</h1>
+
+<p>
+Thank you for completing the Little Gems Nursery registration form.
+</p>
+
+<p>
+Your registration has been successfully received by the nursery team.
+</p>
+
+<div class="info-box">
+
+<h3>What Happens Next?</h3>
+
+<p>
+A member of staff will review the registration information and contact you if any additional information is required.
+</p>
+
+</div>
+
+<a href="/" class="home-btn">
+Return to Homepage
+</a>
+
+</div>
+
+</body>
+</html>
